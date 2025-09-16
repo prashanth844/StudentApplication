@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/myDB
+    username: postgres
+    password: manager
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # auto create/update tables
+    show-sql: true       # log SQL queries
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
